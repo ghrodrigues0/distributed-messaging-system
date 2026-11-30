@@ -20,9 +20,9 @@ public class Zoho {
     private static final Logger Log = Logger.getLogger(Zoho.class.getName());
 
     static final String MAIL_API_BASE = "https://mail.zoho.eu/api";
-    static final String CLIENT_ID = "1000.OSD1FRO943P8LWDAGY57WAUUPJBG1Z";
-    static final String CLIENT_SECRET = "013c57580b5583a9c6dd6b7e6a718bba8f7fc15fa7";
-    static final String REFRESH_TOKEN = "1000.3ccecf0c74f9bfa5ff4042db0ced7712.b0b952af0dec11dc0c7e56b554e28095";
+    static final String CLIENT_ID = System.getenv("ZOHO_CLIENT_ID");
+    static final String CLIENT_SECRET = System.getenv("ZOHO_CLIENT_SECRET");
+    static final String REFRESH_TOKEN = System.getenv("ZOHO_REFRESH_TOKEN");
 
     private static final String ACCOUNTS = "/accounts";
     private static final int PAGE_LIMIT = 200;
